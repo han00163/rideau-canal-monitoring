@@ -42,11 +42,25 @@ The Rideau Canal Skateway in Ottawa is a 7.8 km UNESCO World Heritage skating ro
 
 ```mermaid
 flowchart LR
-    SIM["Sensor simulator<br/>Python, 3 devices<br/>JSON every 10 s"] --> HUB["Azure IoT Hub<br/>rideau-iothub-han00163"]
-    HUB --> ASA["Azure Stream Analytics<br/>5-min tumbling windows<br/>aggregates + safety status"]
-    ASA --> COSMOS[("Cosmos DB<br/>RideauCanalDB /<br/>SensorAggregations")]
-    ASA --> BLOB[("Blob Storage<br/>historical-data")]
-    COSMOS --> DASH["Web dashboard<br/>Azure App Service<br/>refresh every 30 s"]
+    subgraph PC [Local PC]
+        SIM["Sensor simulator<br/>Python, 3 devices<br/>1 reading per device every 10 s"]
+    end
+    subgraph AZ [Microsoft Azure - resource group cst8916-final-rg]
+        HUB["Azure IoT Hub<br/>rideau-iothub-han00163<br/>Free tier, West US"]
+        ASA["Azure Stream Analytics<br/>5-min tumbling window per location<br/>aggregates + safety status"]
+        COSMOS[("Azure Cosmos DB<br/>RideauCanalDB<br/>SensorAggregations")]
+        BLOB[("Azure Blob Storage<br/>historical-data archive")]
+        DASH["Web dashboard<br/>Azure App Service<br/>Flask + Chart.js"]
+    end
+    subgraph UserSide [User]
+        USER["Browser - NCC staff"]
+    end
+    SIM -->|"JSON, 18 msg per min"| HUB
+    HUB --> ASA
+    ASA -->|"5-min summaries"| COSMOS
+    ASA -->|"same rows"| BLOB
+    COSMOS -->|"API queries, cached 10 s"| DASH
+    DASH -->|"HTTPS, refresh every 30 s"| USER
 ```
 
 ### Data flow

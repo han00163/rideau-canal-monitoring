@@ -1,0 +1,1442 @@
+[
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:00:10Z",
+  "iceThickness": 33.1,
+  "surfaceTemperature": -6.5,
+  "snowAccumulation": 3.7,
+  "externalTemperature": -9.3
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:00:10Z",
+  "iceThickness": 27.7,
+  "surfaceTemperature": -1.0,
+  "snowAccumulation": 7.5,
+  "externalTemperature": -3.5
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:00:10Z",
+  "iceThickness": 24.9,
+  "surfaceTemperature": -0.3,
+  "snowAccumulation": 9.7,
+  "externalTemperature": 1.0
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:00:20Z",
+  "iceThickness": 32.7,
+  "surfaceTemperature": -6.7,
+  "snowAccumulation": 3.9,
+  "externalTemperature": -9.2
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:00:20Z",
+  "iceThickness": 27.4,
+  "surfaceTemperature": -1.0,
+  "snowAccumulation": 7.8,
+  "externalTemperature": -4.0
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:00:20Z",
+  "iceThickness": 25.2,
+  "surfaceTemperature": -0.0,
+  "snowAccumulation": 9.5,
+  "externalTemperature": 0.6
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:00:30Z",
+  "iceThickness": 33.1,
+  "surfaceTemperature": -6.8,
+  "snowAccumulation": 3.5,
+  "externalTemperature": -9.7
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:00:30Z",
+  "iceThickness": 27.7,
+  "surfaceTemperature": -0.9,
+  "snowAccumulation": 8.1,
+  "externalTemperature": -3.6
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:00:30Z",
+  "iceThickness": 25.2,
+  "surfaceTemperature": 0.5,
+  "snowAccumulation": 9.4,
+  "externalTemperature": 0.7
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:00:40Z",
+  "iceThickness": 33.4,
+  "surfaceTemperature": -6.5,
+  "snowAccumulation": 3.9,
+  "externalTemperature": -9.5
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:00:40Z",
+  "iceThickness": 27.9,
+  "surfaceTemperature": -1.4,
+  "snowAccumulation": 7.6,
+  "externalTemperature": -3.8
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:00:40Z",
+  "iceThickness": 24.8,
+  "surfaceTemperature": 0.2,
+  "snowAccumulation": 9.0,
+  "externalTemperature": 0.5
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:00:50Z",
+  "iceThickness": 33.4,
+  "surfaceTemperature": -6.6,
+  "snowAccumulation": 3.8,
+  "externalTemperature": -9.8
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:00:50Z",
+  "iceThickness": 27.6,
+  "surfaceTemperature": -0.9,
+  "snowAccumulation": 7.8,
+  "externalTemperature": -3.5
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:00:50Z",
+  "iceThickness": 24.6,
+  "surfaceTemperature": 0.4,
+  "snowAccumulation": 8.7,
+  "externalTemperature": 0.4
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:01:00Z",
+  "iceThickness": 33.8,
+  "surfaceTemperature": -6.4,
+  "snowAccumulation": 3.9,
+  "externalTemperature": -9.4
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:01:00Z",
+  "iceThickness": 27.9,
+  "surfaceTemperature": -0.7,
+  "snowAccumulation": 7.4,
+  "externalTemperature": -4.0
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:01:00Z",
+  "iceThickness": 24.5,
+  "surfaceTemperature": 0.2,
+  "snowAccumulation": 8.5,
+  "externalTemperature": 1.0
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:01:10Z",
+  "iceThickness": 33.9,
+  "surfaceTemperature": -6.5,
+  "snowAccumulation": 4.1,
+  "externalTemperature": -9.5
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:01:10Z",
+  "iceThickness": 28.1,
+  "surfaceTemperature": -0.8,
+  "snowAccumulation": 7.0,
+  "externalTemperature": -4.1
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:01:10Z",
+  "iceThickness": 24.6,
+  "surfaceTemperature": -0.1,
+  "snowAccumulation": 8.7,
+  "externalTemperature": 1.5
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:01:20Z",
+  "iceThickness": 33.7,
+  "surfaceTemperature": -6.7,
+  "snowAccumulation": 4.7,
+  "externalTemperature": -9.4
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:01:20Z",
+  "iceThickness": 27.7,
+  "surfaceTemperature": -1.3,
+  "snowAccumulation": 6.6,
+  "externalTemperature": -3.8
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:01:20Z",
+  "iceThickness": 24.9,
+  "surfaceTemperature": -0.1,
+  "snowAccumulation": 8.3,
+  "externalTemperature": 1.3
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:01:30Z",
+  "iceThickness": 34.0,
+  "surfaceTemperature": -6.6,
+  "snowAccumulation": 5.2,
+  "externalTemperature": -8.9
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:01:30Z",
+  "iceThickness": 27.3,
+  "surfaceTemperature": -1.1,
+  "snowAccumulation": 6.8,
+  "externalTemperature": -3.7
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:01:30Z",
+  "iceThickness": 24.7,
+  "surfaceTemperature": 0.1,
+  "snowAccumulation": 8.0,
+  "externalTemperature": 1.2
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:01:40Z",
+  "iceThickness": 33.8,
+  "surfaceTemperature": -6.0,
+  "snowAccumulation": 5.5,
+  "externalTemperature": -9.2
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:01:40Z",
+  "iceThickness": 27.3,
+  "surfaceTemperature": -1.4,
+  "snowAccumulation": 7.3,
+  "externalTemperature": -3.1
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:01:40Z",
+  "iceThickness": 24.6,
+  "surfaceTemperature": 0.2,
+  "snowAccumulation": 8.4,
+  "externalTemperature": 0.7
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:01:50Z",
+  "iceThickness": 33.9,
+  "surfaceTemperature": -6.0,
+  "snowAccumulation": 5.7,
+  "externalTemperature": -9.1
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:01:50Z",
+  "iceThickness": 27.0,
+  "surfaceTemperature": -1.6,
+  "snowAccumulation": 6.7,
+  "externalTemperature": -2.6
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:01:50Z",
+  "iceThickness": 25.0,
+  "surfaceTemperature": 0.6,
+  "snowAccumulation": 8.3,
+  "externalTemperature": 0.2
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:02:00Z",
+  "iceThickness": 34.1,
+  "surfaceTemperature": -5.5,
+  "snowAccumulation": 5.0,
+  "externalTemperature": -9.1
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:02:00Z",
+  "iceThickness": 26.7,
+  "surfaceTemperature": -1.2,
+  "snowAccumulation": 7.1,
+  "externalTemperature": -3.1
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:02:00Z",
+  "iceThickness": 25.0,
+  "surfaceTemperature": 0.6,
+  "snowAccumulation": 8.2,
+  "externalTemperature": 0.8
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:02:10Z",
+  "iceThickness": 33.9,
+  "surfaceTemperature": -5.9,
+  "snowAccumulation": 5.0,
+  "externalTemperature": -8.8
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:02:10Z",
+  "iceThickness": 26.6,
+  "surfaceTemperature": -1.4,
+  "snowAccumulation": 7.7,
+  "externalTemperature": -2.9
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:02:10Z",
+  "iceThickness": 24.9,
+  "surfaceTemperature": 0.5,
+  "snowAccumulation": 7.9,
+  "externalTemperature": 0.5
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:02:20Z",
+  "iceThickness": 33.6,
+  "surfaceTemperature": -5.8,
+  "snowAccumulation": 4.5,
+  "externalTemperature": -9.2
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:02:20Z",
+  "iceThickness": 26.4,
+  "surfaceTemperature": -1.3,
+  "snowAccumulation": 7.3,
+  "externalTemperature": -2.4
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:02:20Z",
+  "iceThickness": 25.2,
+  "surfaceTemperature": 0.0,
+  "snowAccumulation": 7.8,
+  "externalTemperature": 0.8
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:02:30Z",
+  "iceThickness": 33.3,
+  "surfaceTemperature": -6.2,
+  "snowAccumulation": 5.0,
+  "externalTemperature": -9.1
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:02:30Z",
+  "iceThickness": 26.5,
+  "surfaceTemperature": -1.0,
+  "snowAccumulation": 7.6,
+  "externalTemperature": -2.9
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:02:30Z",
+  "iceThickness": 24.9,
+  "surfaceTemperature": -0.0,
+  "snowAccumulation": 7.9,
+  "externalTemperature": 0.8
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:02:40Z",
+  "iceThickness": 33.4,
+  "surfaceTemperature": -6.0,
+  "snowAccumulation": 5.5,
+  "externalTemperature": -9.6
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:02:40Z",
+  "iceThickness": 26.6,
+  "surfaceTemperature": -1.2,
+  "snowAccumulation": 8.0,
+  "externalTemperature": -3.2
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:02:40Z",
+  "iceThickness": 24.6,
+  "surfaceTemperature": -0.0,
+  "snowAccumulation": 8.0,
+  "externalTemperature": 0.5
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:02:50Z",
+  "iceThickness": 33.2,
+  "surfaceTemperature": -5.6,
+  "snowAccumulation": 5.3,
+  "externalTemperature": -9.0
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:02:50Z",
+  "iceThickness": 26.8,
+  "surfaceTemperature": -1.6,
+  "snowAccumulation": 8.5,
+  "externalTemperature": -2.8
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:02:50Z",
+  "iceThickness": 25.1,
+  "surfaceTemperature": 0.4,
+  "snowAccumulation": 8.7,
+  "externalTemperature": 0.2
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:03:00Z",
+  "iceThickness": 33.1,
+  "surfaceTemperature": -5.9,
+  "snowAccumulation": 5.0,
+  "externalTemperature": -9.6
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:03:00Z",
+  "iceThickness": 26.8,
+  "surfaceTemperature": -1.1,
+  "snowAccumulation": 8.1,
+  "externalTemperature": -2.5
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:03:00Z",
+  "iceThickness": 25.0,
+  "surfaceTemperature": 0.3,
+  "snowAccumulation": 9.3,
+  "externalTemperature": 0.9
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:03:10Z",
+  "iceThickness": 33.1,
+  "surfaceTemperature": -5.7,
+  "snowAccumulation": 4.5,
+  "externalTemperature": -9.7
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:03:10Z",
+  "iceThickness": 27.3,
+  "surfaceTemperature": -1.0,
+  "snowAccumulation": 8.0,
+  "externalTemperature": -2.2
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:03:10Z",
+  "iceThickness": 24.7,
+  "surfaceTemperature": 0.4,
+  "snowAccumulation": 9.4,
+  "externalTemperature": 1.4
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:03:20Z",
+  "iceThickness": 32.9,
+  "surfaceTemperature": -5.3,
+  "snowAccumulation": 4.0,
+  "externalTemperature": -10.0
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:03:20Z",
+  "iceThickness": 27.4,
+  "surfaceTemperature": -0.9,
+  "snowAccumulation": 7.6,
+  "externalTemperature": -2.8
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:03:20Z",
+  "iceThickness": 25.0,
+  "surfaceTemperature": 0.1,
+  "snowAccumulation": 9.6,
+  "externalTemperature": 1.4
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:03:30Z",
+  "iceThickness": 32.8,
+  "surfaceTemperature": -5.3,
+  "snowAccumulation": 4.0,
+  "externalTemperature": -9.3
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:03:30Z",
+  "iceThickness": 27.2,
+  "surfaceTemperature": -0.7,
+  "snowAccumulation": 7.2,
+  "externalTemperature": -3.0
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:03:30Z",
+  "iceThickness": 25.2,
+  "surfaceTemperature": -0.1,
+  "snowAccumulation": 9.4,
+  "externalTemperature": 1.7
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:03:40Z",
+  "iceThickness": 32.5,
+  "surfaceTemperature": -5.5,
+  "snowAccumulation": 4.6,
+  "externalTemperature": -8.7
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:03:40Z",
+  "iceThickness": 26.9,
+  "surfaceTemperature": -1.1,
+  "snowAccumulation": 6.9,
+  "externalTemperature": -2.5
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:03:40Z",
+  "iceThickness": 25.4,
+  "surfaceTemperature": 0.3,
+  "snowAccumulation": 9.3,
+  "externalTemperature": 1.2
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:03:50Z",
+  "iceThickness": 32.8,
+  "surfaceTemperature": -5.3,
+  "snowAccumulation": 4.7,
+  "externalTemperature": -8.1
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:03:50Z",
+  "iceThickness": 27.1,
+  "surfaceTemperature": -1.6,
+  "snowAccumulation": 7.3,
+  "externalTemperature": -2.8
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:03:50Z",
+  "iceThickness": 25.5,
+  "surfaceTemperature": 0.8,
+  "snowAccumulation": 8.9,
+  "externalTemperature": 0.7
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:04:00Z",
+  "iceThickness": 32.5,
+  "surfaceTemperature": -5.4,
+  "snowAccumulation": 4.3,
+  "externalTemperature": -8.1
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:04:00Z",
+  "iceThickness": 27.3,
+  "surfaceTemperature": -1.8,
+  "snowAccumulation": 7.4,
+  "externalTemperature": -3.1
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:04:00Z",
+  "iceThickness": 25.4,
+  "surfaceTemperature": 1.1,
+  "snowAccumulation": 9.5,
+  "externalTemperature": 0.2
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:04:10Z",
+  "iceThickness": 32.6,
+  "surfaceTemperature": -5.7,
+  "snowAccumulation": 3.7,
+  "externalTemperature": -7.9
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:04:10Z",
+  "iceThickness": 27.5,
+  "surfaceTemperature": -2.0,
+  "snowAccumulation": 7.7,
+  "externalTemperature": -3.0
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:04:10Z",
+  "iceThickness": 25.3,
+  "surfaceTemperature": 0.5,
+  "snowAccumulation": 9.0,
+  "externalTemperature": 0.8
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:04:20Z",
+  "iceThickness": 32.9,
+  "surfaceTemperature": -5.7,
+  "snowAccumulation": 4.1,
+  "externalTemperature": -8.0
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:04:20Z",
+  "iceThickness": 27.2,
+  "surfaceTemperature": -2.2,
+  "snowAccumulation": 7.4,
+  "externalTemperature": -2.5
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:04:20Z",
+  "iceThickness": 25.5,
+  "surfaceTemperature": 0.8,
+  "snowAccumulation": 9.6,
+  "externalTemperature": 0.5
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:04:30Z",
+  "iceThickness": 32.8,
+  "surfaceTemperature": -6.1,
+  "snowAccumulation": 4.5,
+  "externalTemperature": -7.7
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:04:30Z",
+  "iceThickness": 27.2,
+  "surfaceTemperature": -1.9,
+  "snowAccumulation": 6.9,
+  "externalTemperature": -2.1
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:04:30Z",
+  "iceThickness": 25.7,
+  "surfaceTemperature": 1.2,
+  "snowAccumulation": 10.0,
+  "externalTemperature": 1.0
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:04:40Z",
+  "iceThickness": 32.4,
+  "surfaceTemperature": -5.9,
+  "snowAccumulation": 4.2,
+  "externalTemperature": -7.4
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:04:40Z",
+  "iceThickness": 27.4,
+  "surfaceTemperature": -1.5,
+  "snowAccumulation": 7.3,
+  "externalTemperature": -2.5
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:04:40Z",
+  "iceThickness": 25.8,
+  "surfaceTemperature": 0.6,
+  "snowAccumulation": 10.4,
+  "externalTemperature": 1.5
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:04:50Z",
+  "iceThickness": 32.3,
+  "surfaceTemperature": -5.6,
+  "snowAccumulation": 4.1,
+  "externalTemperature": -7.9
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:04:50Z",
+  "iceThickness": 27.7,
+  "surfaceTemperature": -1.7,
+  "snowAccumulation": 6.7,
+  "externalTemperature": -2.9
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:04:50Z",
+  "iceThickness": 25.6,
+  "surfaceTemperature": 0.9,
+  "snowAccumulation": 11.0,
+  "externalTemperature": 1.1
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:05:00Z",
+  "iceThickness": 32.5,
+  "surfaceTemperature": -5.7,
+  "snowAccumulation": 4.7,
+  "externalTemperature": -8.0
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:05:00Z",
+  "iceThickness": 28.0,
+  "surfaceTemperature": -2.0,
+  "snowAccumulation": 7.3,
+  "externalTemperature": -3.3
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:05:00Z",
+  "iceThickness": 25.9,
+  "surfaceTemperature": 0.6,
+  "snowAccumulation": 10.4,
+  "externalTemperature": 1.0
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:05:10Z",
+  "iceThickness": 32.8,
+  "surfaceTemperature": -6.0,
+  "snowAccumulation": 4.8,
+  "externalTemperature": -8.1
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:05:10Z",
+  "iceThickness": 27.8,
+  "surfaceTemperature": -1.8,
+  "snowAccumulation": 7.0,
+  "externalTemperature": -3.0
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:05:10Z",
+  "iceThickness": 25.3,
+  "surfaceTemperature": 1.0,
+  "snowAccumulation": 10.4,
+  "externalTemperature": 1.3
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:05:20Z",
+  "iceThickness": 33.0,
+  "surfaceTemperature": -5.8,
+  "snowAccumulation": 4.5,
+  "externalTemperature": -8.8
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:05:20Z",
+  "iceThickness": 27.9,
+  "surfaceTemperature": -1.9,
+  "snowAccumulation": 6.8,
+  "externalTemperature": -2.6
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:05:20Z",
+  "iceThickness": 25.5,
+  "surfaceTemperature": 0.6,
+  "snowAccumulation": 10.1,
+  "externalTemperature": 1.1
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:05:30Z",
+  "iceThickness": 32.9,
+  "surfaceTemperature": -6.0,
+  "snowAccumulation": 4.0,
+  "externalTemperature": -8.9
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:05:30Z",
+  "iceThickness": 28.2,
+  "surfaceTemperature": -1.6,
+  "snowAccumulation": 7.3,
+  "externalTemperature": -2.5
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:05:30Z",
+  "iceThickness": 25.2,
+  "surfaceTemperature": 0.6,
+  "snowAccumulation": 9.5,
+  "externalTemperature": 0.9
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:05:40Z",
+  "iceThickness": 32.9,
+  "surfaceTemperature": -6.0,
+  "snowAccumulation": 4.2,
+  "externalTemperature": -9.0
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:05:40Z",
+  "iceThickness": 28.1,
+  "surfaceTemperature": -1.8,
+  "snowAccumulation": 7.2,
+  "externalTemperature": -2.1
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:05:40Z",
+  "iceThickness": 25.4,
+  "surfaceTemperature": 0.2,
+  "snowAccumulation": 9.1,
+  "externalTemperature": 0.9
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:05:50Z",
+  "iceThickness": 33.0,
+  "surfaceTemperature": -6.1,
+  "snowAccumulation": 4.6,
+  "externalTemperature": -8.7
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:05:50Z",
+  "iceThickness": 28.1,
+  "surfaceTemperature": -2.0,
+  "snowAccumulation": 6.8,
+  "externalTemperature": -2.8
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:05:50Z",
+  "iceThickness": 25.2,
+  "surfaceTemperature": 0.2,
+  "snowAccumulation": 9.6,
+  "externalTemperature": 0.4
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:06:00Z",
+  "iceThickness": 32.9,
+  "surfaceTemperature": -6.0,
+  "snowAccumulation": 4.1,
+  "externalTemperature": -8.5
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:06:00Z",
+  "iceThickness": 28.0,
+  "surfaceTemperature": -2.1,
+  "snowAccumulation": 7.0,
+  "externalTemperature": -3.4
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:06:00Z",
+  "iceThickness": 25.3,
+  "surfaceTemperature": 0.5,
+  "snowAccumulation": 9.2,
+  "externalTemperature": 0.4
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:06:10Z",
+  "iceThickness": 32.7,
+  "surfaceTemperature": -5.5,
+  "snowAccumulation": 4.1,
+  "externalTemperature": -9.1
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:06:10Z",
+  "iceThickness": 27.7,
+  "surfaceTemperature": -1.7,
+  "snowAccumulation": 7.0,
+  "externalTemperature": -3.0
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:06:10Z",
+  "iceThickness": 25.4,
+  "surfaceTemperature": 0.9,
+  "snowAccumulation": 9.4,
+  "externalTemperature": 1.0
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:06:20Z",
+  "iceThickness": 33.0,
+  "surfaceTemperature": -5.5,
+  "snowAccumulation": 4.4,
+  "externalTemperature": -9.1
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:06:20Z",
+  "iceThickness": 28.0,
+  "surfaceTemperature": -1.5,
+  "snowAccumulation": 7.5,
+  "externalTemperature": -2.7
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:06:20Z",
+  "iceThickness": 25.3,
+  "surfaceTemperature": 0.6,
+  "snowAccumulation": 9.1,
+  "externalTemperature": 1.2
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:06:30Z",
+  "iceThickness": 33.2,
+  "surfaceTemperature": -5.5,
+  "snowAccumulation": 4.5,
+  "externalTemperature": -9.3
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:06:30Z",
+  "iceThickness": 27.6,
+  "surfaceTemperature": -1.7,
+  "snowAccumulation": 7.1,
+  "externalTemperature": -3.0
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:06:30Z",
+  "iceThickness": 25.3,
+  "surfaceTemperature": 0.2,
+  "snowAccumulation": 8.9,
+  "externalTemperature": 1.4
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:06:40Z",
+  "iceThickness": 33.4,
+  "surfaceTemperature": -6.0,
+  "snowAccumulation": 4.3,
+  "externalTemperature": -9.2
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:06:40Z",
+  "iceThickness": 27.5,
+  "surfaceTemperature": -1.9,
+  "snowAccumulation": 7.0,
+  "externalTemperature": -2.5
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:06:40Z",
+  "iceThickness": 25.3,
+  "surfaceTemperature": 0.4,
+  "snowAccumulation": 9.4,
+  "externalTemperature": 1.7
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:06:50Z",
+  "iceThickness": 33.2,
+  "surfaceTemperature": -6.5,
+  "snowAccumulation": 4.1,
+  "externalTemperature": -8.9
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:06:50Z",
+  "iceThickness": 27.8,
+  "surfaceTemperature": -1.4,
+  "snowAccumulation": 6.9,
+  "externalTemperature": -2.3
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:06:50Z",
+  "iceThickness": 25.3,
+  "surfaceTemperature": 0.4,
+  "snowAccumulation": 9.1,
+  "externalTemperature": 1.2
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:07:00Z",
+  "iceThickness": 33.1,
+  "surfaceTemperature": -6.9,
+  "snowAccumulation": 3.9,
+  "externalTemperature": -8.7
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:07:00Z",
+  "iceThickness": 27.7,
+  "surfaceTemperature": -1.7,
+  "snowAccumulation": 6.9,
+  "externalTemperature": -2.8
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:07:00Z",
+  "iceThickness": 25.4,
+  "surfaceTemperature": -0.1,
+  "snowAccumulation": 9.1,
+  "externalTemperature": 1.3
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:07:10Z",
+  "iceThickness": 32.7,
+  "surfaceTemperature": -6.6,
+  "snowAccumulation": 3.5,
+  "externalTemperature": -8.8
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:07:10Z",
+  "iceThickness": 27.3,
+  "surfaceTemperature": -1.7,
+  "snowAccumulation": 6.6,
+  "externalTemperature": -3.1
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:07:10Z",
+  "iceThickness": 25.5,
+  "surfaceTemperature": -0.2,
+  "snowAccumulation": 9.5,
+  "externalTemperature": 1.6
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:07:20Z",
+  "iceThickness": 32.6,
+  "surfaceTemperature": -7.0,
+  "snowAccumulation": 3.0,
+  "externalTemperature": -8.8
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:07:20Z",
+  "iceThickness": 27.7,
+  "surfaceTemperature": -1.8,
+  "snowAccumulation": 6.8,
+  "externalTemperature": -2.7
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:07:20Z",
+  "iceThickness": 25.6,
+  "surfaceTemperature": 0.2,
+  "snowAccumulation": 10.1,
+  "externalTemperature": 1.2
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:07:30Z",
+  "iceThickness": 32.3,
+  "surfaceTemperature": -7.2,
+  "snowAccumulation": 2.6,
+  "externalTemperature": -8.6
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:07:30Z",
+  "iceThickness": 27.7,
+  "surfaceTemperature": -2.0,
+  "snowAccumulation": 7.0,
+  "externalTemperature": -2.4
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:07:30Z",
+  "iceThickness": 25.2,
+  "surfaceTemperature": 0.3,
+  "snowAccumulation": 10.4,
+  "externalTemperature": 0.7
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:07:40Z",
+  "iceThickness": 32.6,
+  "surfaceTemperature": -6.5,
+  "snowAccumulation": 2.3,
+  "externalTemperature": -9.2
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:07:40Z",
+  "iceThickness": 27.5,
+  "surfaceTemperature": -1.7,
+  "snowAccumulation": 7.6,
+  "externalTemperature": -2.6
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:07:40Z",
+  "iceThickness": 25.4,
+  "surfaceTemperature": -0.2,
+  "snowAccumulation": 10.6,
+  "externalTemperature": 0.9
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:07:50Z",
+  "iceThickness": 32.4,
+  "surfaceTemperature": -6.2,
+  "snowAccumulation": 2.9,
+  "externalTemperature": -9.1
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:07:50Z",
+  "iceThickness": 27.2,
+  "surfaceTemperature": -1.1,
+  "snowAccumulation": 7.9,
+  "externalTemperature": -2.9
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:07:50Z",
+  "iceThickness": 25.2,
+  "surfaceTemperature": -0.2,
+  "snowAccumulation": 10.5,
+  "externalTemperature": 0.7
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:08:00Z",
+  "iceThickness": 32.7,
+  "surfaceTemperature": -5.8,
+  "snowAccumulation": 2.5,
+  "externalTemperature": -8.5
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:08:00Z",
+  "iceThickness": 27.4,
+  "surfaceTemperature": -0.8,
+  "snowAccumulation": 8.0,
+  "externalTemperature": -3.0
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:08:00Z",
+  "iceThickness": 25.4,
+  "surfaceTemperature": 0.3,
+  "snowAccumulation": 10.2,
+  "externalTemperature": 1.1
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:08:10Z",
+  "iceThickness": 32.8,
+  "surfaceTemperature": -5.9,
+  "snowAccumulation": 2.6,
+  "externalTemperature": -8.3
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:08:10Z",
+  "iceThickness": 27.2,
+  "surfaceTemperature": -0.5,
+  "snowAccumulation": 8.3,
+  "externalTemperature": -3.5
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:08:10Z",
+  "iceThickness": 25.6,
+  "surfaceTemperature": 0.0,
+  "snowAccumulation": 10.1,
+  "externalTemperature": 1.2
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:08:20Z",
+  "iceThickness": 32.7,
+  "surfaceTemperature": -6.4,
+  "snowAccumulation": 3.2,
+  "externalTemperature": -8.8
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:08:20Z",
+  "iceThickness": 27.0,
+  "surfaceTemperature": -0.3,
+  "snowAccumulation": 8.0,
+  "externalTemperature": -2.9
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:08:20Z",
+  "iceThickness": 25.7,
+  "surfaceTemperature": -0.2,
+  "snowAccumulation": 9.5,
+  "externalTemperature": 1.7
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:08:30Z",
+  "iceThickness": 32.4,
+  "surfaceTemperature": -6.1,
+  "snowAccumulation": 3.2,
+  "externalTemperature": -8.5
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:08:30Z",
+  "iceThickness": 27.2,
+  "surfaceTemperature": -0.3,
+  "snowAccumulation": 7.9,
+  "externalTemperature": -2.6
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:08:30Z",
+  "iceThickness": 25.3,
+  "surfaceTemperature": -0.4,
+  "snowAccumulation": 9.8,
+  "externalTemperature": 1.4
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:08:40Z",
+  "iceThickness": 32.6,
+  "surfaceTemperature": -6.1,
+  "snowAccumulation": 3.3,
+  "externalTemperature": -8.7
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:08:40Z",
+  "iceThickness": 27.5,
+  "surfaceTemperature": -0.6,
+  "snowAccumulation": 8.0,
+  "externalTemperature": -2.9
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:08:40Z",
+  "iceThickness": 25.0,
+  "surfaceTemperature": -0.7,
+  "snowAccumulation": 9.5,
+  "externalTemperature": 0.9
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:08:50Z",
+  "iceThickness": 32.7,
+  "surfaceTemperature": -5.8,
+  "snowAccumulation": 3.0,
+  "externalTemperature": -9.1
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:08:50Z",
+  "iceThickness": 27.5,
+  "surfaceTemperature": -0.5,
+  "snowAccumulation": 8.5,
+  "externalTemperature": -2.9
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:08:50Z",
+  "iceThickness": 24.9,
+  "surfaceTemperature": -1.0,
+  "snowAccumulation": 9.1,
+  "externalTemperature": 0.6
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:09:00Z",
+  "iceThickness": 32.5,
+  "surfaceTemperature": -6.3,
+  "snowAccumulation": 3.2,
+  "externalTemperature": -9.3
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:09:00Z",
+  "iceThickness": 27.9,
+  "surfaceTemperature": -0.5,
+  "snowAccumulation": 8.6,
+  "externalTemperature": -3.4
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:09:00Z",
+  "iceThickness": 25.2,
+  "surfaceTemperature": -0.8,
+  "snowAccumulation": 9.7,
+  "externalTemperature": 0.7
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:09:10Z",
+  "iceThickness": 32.5,
+  "surfaceTemperature": -6.3,
+  "snowAccumulation": 2.9,
+  "externalTemperature": -9.8
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:09:10Z",
+  "iceThickness": 28.2,
+  "surfaceTemperature": -0.7,
+  "snowAccumulation": 8.8,
+  "externalTemperature": -3.4
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:09:10Z",
+  "iceThickness": 24.8,
+  "surfaceTemperature": -0.5,
+  "snowAccumulation": 9.2,
+  "externalTemperature": 0.3
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:09:20Z",
+  "iceThickness": 32.7,
+  "surfaceTemperature": -6.5,
+  "snowAccumulation": 3.6,
+  "externalTemperature": -10.2
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:09:20Z",
+  "iceThickness": 28.3,
+  "surfaceTemperature": -0.6,
+  "snowAccumulation": 9.0,
+  "externalTemperature": -3.7
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:09:20Z",
+  "iceThickness": 24.9,
+  "surfaceTemperature": -0.5,
+  "snowAccumulation": 9.2,
+  "externalTemperature": 0.9
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:09:30Z",
+  "iceThickness": 33.1,
+  "surfaceTemperature": -6.6,
+  "snowAccumulation": 3.8,
+  "externalTemperature": -9.8
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:09:30Z",
+  "iceThickness": 28.3,
+  "surfaceTemperature": -0.3,
+  "snowAccumulation": 8.4,
+  "externalTemperature": -3.9
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:09:30Z",
+  "iceThickness": 25.0,
+  "surfaceTemperature": -0.7,
+  "snowAccumulation": 8.9,
+  "externalTemperature": 0.4
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:09:40Z",
+  "iceThickness": 32.7,
+  "surfaceTemperature": -6.6,
+  "snowAccumulation": 3.9,
+  "externalTemperature": -10.0
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:09:40Z",
+  "iceThickness": 28.0,
+  "surfaceTemperature": -0.2,
+  "snowAccumulation": 8.5,
+  "externalTemperature": -3.9
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:09:40Z",
+  "iceThickness": 25.2,
+  "surfaceTemperature": -0.1,
+  "snowAccumulation": 9.3,
+  "externalTemperature": 0.6
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:09:50Z",
+  "iceThickness": 32.9,
+  "surfaceTemperature": -6.0,
+  "snowAccumulation": 3.8,
+  "externalTemperature": -9.8
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:09:50Z",
+  "iceThickness": 28.0,
+  "surfaceTemperature": 0.1,
+  "snowAccumulation": 8.8,
+  "externalTemperature": -4.2
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:09:50Z",
+  "iceThickness": 24.9,
+  "surfaceTemperature": -0.3,
+  "snowAccumulation": 9.7,
+  "externalTemperature": 0.8
+ },
+ {
+  "location": "dows-lake",
+  "timestamp": "2026-12-10T20:10:00Z",
+  "iceThickness": 32.7,
+  "surfaceTemperature": -6.4,
+  "snowAccumulation": 4.1,
+  "externalTemperature": -9.4
+ },
+ {
+  "location": "fifth-avenue",
+  "timestamp": "2026-12-10T20:10:00Z",
+  "iceThickness": 28.3,
+  "surfaceTemperature": -0.1,
+  "snowAccumulation": 8.6,
+  "externalTemperature": -4.6
+ },
+ {
+  "location": "nac",
+  "timestamp": "2026-12-10T20:10:00Z",
+  "iceThickness": 24.5,
+  "surfaceTemperature": -0.3,
+  "snowAccumulation": 9.5,
+  "externalTemperature": 0.5
+ }
+]
